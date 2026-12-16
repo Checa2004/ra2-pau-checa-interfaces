@@ -443,19 +443,22 @@ h2 {
 .feature-copy,
 .achievement-copy {
   padding: clamp(17px, 2vw, 26px);
+  background-color: #f3fb14;
+  color: #09265f;
 }
 
 .card-kicker {
   display: block;
   margin-bottom: 14px;
-  color: var(--page-accent);
-  font-size: 9px;
+  color: #09265f;
+  font-size: 10px;
 }
 
 .feature-copy h2,
 .achievement-copy h2,
 .hobby-notes h2 {
   margin-bottom: 10px;
+  color: #09265f;
   font-size: clamp(19px, 2vw, 25px);
   letter-spacing: -0.05em;
 }
@@ -464,15 +467,9 @@ h2 {
 .achievement-copy p,
 .hobby-notes p {
   margin-bottom: 0;
-  color: var(--page-muted);
+  color: #09265f;
   font-size: 13px;
   line-height: 1.65;
-}
-
-.page--lime .feature-copy p,
-.page--lime .achievement-copy p,
-.page--lime .hobby-notes p {
-  color: #234170;
 }
 
 .achievement-art {
@@ -778,7 +775,9 @@ h2 {
 }
 
 .hobby-notes article {
-  max-width: 290px;
+  padding: 20px 22px;
+  background-color: #f3fb14;
+  color: #09265f;
 }
 
 .site-footer {
@@ -858,10 +857,6 @@ h2 {
   .hobby-notes {
     grid-template-columns: 1fr;
     gap: 22px;
-  }
-
-  .hobby-notes article {
-    max-width: none;
   }
 }
 
